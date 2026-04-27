@@ -28,26 +28,26 @@ Input Cleaning: User-provided data is filtered using sanitization functions to p
 Session Management: Security checks are included at the top of every restricted page to ensure only authorized sessions can access the dashboards.
 
 ## Technical Stack
-### Backend: PHP 8.x
+#### Backend: PHP 8.x
 
-### Database: MySQL
+#### Database: MySQL
 
-### Frontend: HTML5 and CSS3
+#### Frontend: HTML5 and CSS3
 
-### API: Google Books API (v1)
+#### API: Google Books API (v1)
 
-### Version Control: Git
+#### Version Control: Git
 
 ## Project Structure
-### admin/: Contains the logic and dashboard for administrative tasks.
+#### admin/: Contains the logic and dashboard for administrative tasks.
 
-### superadmin/: Contains user management and deletion tools.
+#### superadmin/: Contains user management and deletion tools.
 
-### user/: Handles registration, login, and the book request interface.
+#### user/: Handles registration, login, and the book request interface.
 
-### config/: Contains the database connection settings.
+#### config/: Contains the database connection settings.
 
-### includes/: Stores the authentication scripts used across the site.
+#### includes/: Stores the authentication scripts used across the site.
 
 ## Setup Instructions
 Clone the repository to your local machine.
